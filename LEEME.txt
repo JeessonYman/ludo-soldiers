@@ -1,0 +1,19 @@
+LUDO SOLDIERS ONLINE
+Requisito: tener Node.js instalado (https://nodejs.org)
+
+Windows:  1) doble clic en install.bat   2) doble clic en start.bat
+Mac/Linux: ./install.sh   luego   ./start.sh
+
+Abre http://localhost:3000 -> "Crear sala" -> comparte el código de 4 letras.
+Otros dispositivos en tu red: http://IP-DE-TU-PC:3000
+Por internet: ngrok http 3000, o súbelo a Render (Build: npm install / Start: npm start).
+
+Carpetas:
+  server.js        servidor de salas (WebSocket)
+  public/index.html  el juego (cliente 2D)
+  package.json     dependencias
+
+Controles del mapa (celular, tablet, PC, TV):
+  - ＋ / － / ⤢ junto al dado: acercar, alejar y ver todo. En celular también se puede pellizcar y arrastrar.
+  - En PC: rueda del mouse para acercar y arrastrar para moverse.
+  - Al trazar una ruta en pantallas pequeñas el mapa se acerca solo a esa zona.
