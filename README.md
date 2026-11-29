@@ -12,13 +12,21 @@ Crea una sala, comparte el código de 4 letras y juega desde el celular, la tabl
 ![Multijugador](https://img.shields.io/badge/Multijugador-2--4_jugadores-a77bff?style=for-the-badge)
 ![Responsive](https://img.shields.io/badge/Responsive-📱_💻_📺-22d3ee?style=for-the-badge)
 
-**[🎮 Jugar ahora](https://TU-SERVICIO.onrender.com)** &nbsp;·&nbsp; [📖 Cómo se juega](#-cómo-se-juega) &nbsp;·&nbsp; [🚀 Instalación](#-instalación-local) &nbsp;·&nbsp; [☁️ Despliegue](#️-despliegue-en-rendercom)
+<p align="center">
+  <a href="https://ludo-soldiers.onrender.com/"><b>🎮 Jugar ahora</b></a> &nbsp;·&nbsp;
+  <a href="#caracteristicas">✨ Características</a> &nbsp;·&nbsp;
+  <a href="#como-se-juega">📖 Cómo se juega</a> &nbsp;·&nbsp;
+  <a href="#instalacion-local">🚀 Instalación</a> &nbsp;·&nbsp;
+  <a href="#despliegue">☁️ Despliegue</a>
+</p>
 
 <img src="docs/partida-escritorio.png" alt="Partida de Ludo Soldiers en escritorio" width="860">
 
 </div>
 
 ---
+
+<a id="caracteristicas"></a>
 
 ## ✨ Características
 
@@ -35,6 +43,8 @@ Crea una sala, comparte el código de 4 letras y juega desde el celular, la tabl
 | 🎨 **Personalízate** | 8 colores y 8 estilos de pieza: soldado, peón, robot, gato, zorro, rana, unicornio y alien. |
 | 📱 **Responsivo** | Celular, tablet, laptop, PC y TV, en vertical y horizontal, con zoom y arrastre del mapa. |
 
+<a id="capturas"></a>
+
 ## 📸 Capturas
 
 <div align="center">
@@ -44,6 +54,8 @@ Crea una sala, comparte el código de 4 letras y juega desde el celular, la tabl
 | <img src="docs/menu-celular.png" width="230"> | <img src="docs/partida-celular.png" width="230"> | <img src="docs/reacciones-chat.png" width="330"> |
 
 </div>
+
+<a id="como-se-juega"></a>
 
 ## 🎮 Cómo se juega
 
@@ -84,6 +96,8 @@ Llevar tus **4 soldados** hasta la **base enemiga** (la última casilla del reco
 | Ver todo el mapa | Botón ⤢ | Botón ⤢ |
 | Reacciones | Botón 😀 | Botón 😀 |
 
+<a id="instalacion-local"></a>
+
 ## 🚀 Instalación local
 
 Necesitas [Node.js](https://nodejs.org) instalado.
@@ -103,6 +117,8 @@ Abre **http://localhost:3000** en el navegador, crea una sala y comparte el cód
 - En la misma red WiFi: que abran `http://IP-DE-TU-PC:3000`.
 - Por internet: ejecuta `ngrok http 3000` y comparte el enlace que te da.
 
+<a id="despliegue"></a>
+
 ## ☁️ Despliegue en Render.com
 
 1. Sube este repositorio a GitHub (con `server.js`, `package.json` y la carpeta `public` en la raíz).
@@ -120,6 +136,8 @@ Abre **http://localhost:3000** en el navegador, crea una sala y comparte el cód
 
 > ⏱️ En el plan gratis el servicio se duerme tras 15 minutos sin tráfico y la primera visita puede tardar cerca de 1 minuto. Mientras haya una partida en curso se mantiene despierto.
 
+<a id="estructura"></a>
+
 ## 🗂️ Estructura del proyecto
 
 ```
@@ -132,6 +150,8 @@ ludo-soldiers/
 │   └── index.html     # Todo el juego: interfaz, canvas, sonido y lógica
 └── docs/              # Capturas del README
 ```
+
+<a id="por-dentro"></a>
 
 ## 🧠 Cómo funciona por dentro
 
